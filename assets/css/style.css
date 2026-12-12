@@ -1,0 +1,363 @@
+
+/* ===== GLOBAL STYLE ===== */
+
+:root {
+    --burgundy: #762c46;
+    --dark: #4c1b30;
+    --gold: #d5ad79;
+    --rose: #c18b78;
+    --cream: #fffaf5;
+    --text: #34252b;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--cream);
+    color: var(--text);
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ===== NAVBAR ===== */
+
+.navbar {
+    background: white;
+    padding: 20px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    box-shadow: 0 2px 10px #0001;
+}
+
+.logo {
+    font-size: 25px;
+    color: var(--burgundy);
+    font-weight: bold;
+}
+
+.nav-links {
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: var(--text);
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: var(--rose);
+}
+
+.nav-register, .nav-login {
+    padding: 11px 20px;
+    border: 1px solid var(--burgundy);
+    color: var(--burgundy);
+    border-radius: 4px;
+}
+
+.nav-register {
+    background: var(--burgundy);
+    color: white;
+}
+
+/* ===== HERO SECTION ===== */
+
+.hero {
+    min-height: 520px;
+    padding: 100px 9%;
+    display: flex;
+    align-items: center;
+    color: white;
+    background:
+        linear-gradient(#4c1b30aa, #4c1b30aa),
+        url("../images/home-banner.jpg") center/cover no-repeat;
+}
+
+.hero h1 {
+    font-family: Georgia, serif;
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero p {
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.primary-btn {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--dark);
+    padding: 14px 25px;
+    border-radius: 4px;
+}
+
+/* ===== SECTION HEADINGS ===== */
+
+.section-padding {
+    padding: 70px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.section-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    color: var(--dark);
+}
+
+/* ===== CATEGORIES & PRODUCTS ===== */
+
+.category-grid, .product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.category-card, .product-card {
+    background: white;
+    text-align: center;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 3px 15px #0001;
+    padding-bottom: 18px;
+}
+
+.category-image, .product-image {
+    height: 210px;
+    background: #f3e3df;
+    overflow: hidden;
+}
+
+.category-image img, .product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.product-info {
+    padding: 15px;
+}
+
+.product-info h3 {
+    color: var(--burgundy);
+    margin-bottom: 10px;
+}
+
+.product-info strong {
+    color: var(--burgundy);
+}
+
+/* ===== LOGIN & REGISTER ===== */
+
+.auth-body {
+    min-height: 100vh;
+    background: var(--cream);
+}
+
+.auth-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 100vh;
+}
+
+.auth-visual {
+    padding: 45px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background:
+        linear-gradient(#4c1b3070, #4c1b30d9),
+        url("../images/login-bg.jpg") center/cover no-repeat;
+}
+
+.auth-logo {
+    color: var(--gold);
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.auth-visual-content h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    margin: 20px 0;
+}
+
+.visual-description {
+    line-height: 1.8;
+}
+
+.auth-form-side {
+    padding: 60px 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+}
+
+.back-home {
+    position: absolute;
+    top: 30px;
+    left: 10%;
+    color: var(--burgundy);
+}
+
+.auth-form-container {
+    width: 100%;
+    max-width: 450px;
+    margin: auto;
+}
+
+.auth-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.auth-heading h2 {
+    font-family: Georgia, serif;
+    font-size: 35px;
+    color: var(--dark);
+    margin: 12px 0;
+}
+
+.section-subtitle {
+    color: var(--rose);
+    letter-spacing: 2px;
+    font-size: 12px;
+}
+
+.auth-form label {
+    display: block;
+    margin: 16px 0 8px;
+    font-weight: 600;
+    font-size: 13px;
+}
+
+.auth-form input, .auth-form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #e4d1d3;
+    border-radius: 4px;
+    outline: none;
+}
+
+.auth-form input:focus, .auth-form textarea:focus {
+    border-color: var(--rose);
+}
+
+.auth-submit {
+    width: 100%;
+    padding: 15px;
+    margin-top: 25px;
+    background: var(--burgundy);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.auth-submit:hover {
+    background: var(--dark);
+}
+
+.auth-switch, .auth-bottom {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 13px;
+}
+
+.auth-switch a, .auth-bottom a {
+    color: var(--burgundy);
+    font-weight: bold;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+/* ===== MESSAGES ===== */
+
+.error-message {
+    background: #ffe8e8;
+    color: #a32c37;
+    padding: 12px;
+    margin-bottom: 15px;
+}
+
+.success-message {
+    background: #e8f7e9;
+    color: #287b40;
+    padding: 12px;
+    margin-bottom: 15px;
+}
+
+/* ===== FOOTER ===== */
+
+.footer {
+    background: var(--dark);
+    color: white;
+    padding: 45px 8%;
+    text-align: center;
+}
+
+.footer a {
+    color: var(--gold);
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+@media (max-width: 768px) {
+    .auth-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .auth-visual {
+        min-height: 350px;
+    }
+
+    .category-grid, .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .navbar {
+        gap: 15px;
+        justify-content: center;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .category-grid, .product-grid {
+        grid-template-columns: 1fr;
+    }
+}
